@@ -1,0 +1,5 @@
+# 超大原始Excel不上传云端
+data/raw/*.xlsx
+# Python缓存文件
+__pycache__/
+*.pyc
